@@ -494,3 +494,19 @@ class _SpikeHomeScreenState extends State<SpikeHomeScreen> {
   }
 }
 ```
+
+## output build
+
+Command:
+
+```console
+$ flutter build apk --release
+```
+
+Output:
+
+```text
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 1612 bytes (99.9% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Running Gradle task 'assembleRelease'...                           88.4s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (90.5MB)
+```
